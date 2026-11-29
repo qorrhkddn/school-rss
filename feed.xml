@@ -5,7 +5,7 @@
     <link />
     <description>웹사이트 게시판 및 페이지 변경사항</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:55:51 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:55:53 +0900</lastBuildDate>
     <item>
       <title>[관곡초등학교/급식식단] [페이지 변경] 급식식단</title>
       <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/ad/fm/foodmenu/selectFoodMenuView.do?mi=19574</link>
@@ -193,6 +193,13 @@
       <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1585251</link>
       <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-11-22</description>
       <guid isPermaLink="false">991bcdb4900a6d8e90cbfbacb5bd78f8</guid>
+      <pubDate>2026-11-22</pubDate>
+    </item>
+    <item>
+      <title>[관곡초등학교/가정통신문(교육청)] 2026년 폰프리 스쿨 운영에 관한 설문조사 안내</title>
+      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1585251</link>
+      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-11-22</description>
+      <guid isPermaLink="false">5a8f0764ead9fca9c0caf4fb041c6241</guid>
       <pubDate>2026-11-22</pubDate>
     </item>
     <item>
@@ -6417,34 +6424,6 @@
       <description>사이트: 관곡초등학교 | 게시판: 업무추진비집행현황 | 등록일: 2026-06-04</description>
       <guid isPermaLink="false">1c8360ff0e03a7d4b0f7dc0654fdea15</guid>
       <pubDate>2026-06-04</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] [용인문화재단] 2026 생활밀착형 문화예술교육 '가가호호' 참여자 모집 안내새로운 글</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1525540</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-02</description>
-      <guid isPermaLink="false">f94bced6ba69d281b0fa9acab90fc3d6</guid>
-      <pubDate>2026-06-02</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] 2026 상반기 미과원 공유학교(3차) 참가 안내새로운 글</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1525505</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-02</description>
-      <guid isPermaLink="false">900980904d7d3e0780b805bb6ef96569</guid>
-      <pubDate>2026-06-02</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] [용인문화재단] 2026 생활밀착형 문화예술교육 '가가호호' 참여자 모집 안내</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1525540</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-02</description>
-      <guid isPermaLink="false">482fa2226a53051f283ffaba85284268</guid>
-      <pubDate>2026-06-02</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] 2026 상반기 미과원 공유학교(3차) 참가 안내</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1525505</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-02</description>
-      <guid isPermaLink="false">1ba4e1d223a809ab97d6a2301e41591f</guid>
-      <pubDate>2026-06-02</pubDate>
     </item>
   </channel>
 </rss>
