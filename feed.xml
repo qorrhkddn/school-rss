@@ -5,7 +5,14 @@
     <link />
     <description>웹사이트 게시판 및 페이지 변경사항</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:43:05 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:43:05 +0900</lastBuildDate>
+    <item>
+      <title>[관곡초등학교/급식식단] [페이지 변경] 급식식단</title>
+      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/ad/fm/foodmenu/selectFoodMenuView.do?mi=19574</link>
+      <description>사이트: 관곡초등학교 | 게시판: 급식식단 | 등록일: 2026-12-06</description>
+      <guid isPermaLink="false">f43e671fec61694db93fd30a8198142b</guid>
+      <pubDate>2026-12-06</pubDate>
+    </item>
     <item>
       <title>[관곡초등학교/가정통신문(교육청)] 2026 미디어·방송 전문가 진로 특강 2차 참여 신청 안내새로운 글</title>
       <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1588551</link>
@@ -6578,20 +6585,6 @@
       <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-09</description>
       <guid isPermaLink="false">7bc82d864767b6c0fe7ba02b8e35ca51</guid>
       <pubDate>2026-06-09</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] (초3학년~중학교 재학생) 2026 윤동주 문학제 공모형 프로그램 참가 학생 모집 안내새로운 글</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1526628</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-08</description>
-      <guid isPermaLink="false">d84b3f0d1c22e66fcfac4720cc26a325</guid>
-      <pubDate>2026-06-08</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] (초3학년~중학교 재학생) 2026 윤동주 문학제 공모형 프로그램 참가 학생 모집 안내</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1526628</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-08</description>
-      <guid isPermaLink="false">d1b2703032dba68e846c8d487b4831a9</guid>
-      <pubDate>2026-06-08</pubDate>
     </item>
   </channel>
 </rss>
