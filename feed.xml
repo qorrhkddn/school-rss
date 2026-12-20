@@ -5,7 +5,14 @@
     <link />
     <description>웹사이트 게시판 및 페이지 변경사항</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:43:04 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:43:05 +0900</lastBuildDate>
+    <item>
+      <title>[관곡초등학교/급식식단] [페이지 변경] 급식식단</title>
+      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/ad/fm/foodmenu/selectFoodMenuView.do?mi=19574</link>
+      <description>사이트: 관곡초등학교 | 게시판: 급식식단 | 등록일: 2026-12-20</description>
+      <guid isPermaLink="false">a31baccc4599ca1315906354b819f57b</guid>
+      <pubDate>2026-12-20</pubDate>
+    </item>
     <item>
       <title>[관곡초등학교/가정통신문(교육청)] 2026년 학생건강증진센터 학부모 대상 '경기건강ON스쿨' 온라인 교육 안내새로운 글</title>
       <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1591513</link>
@@ -6676,20 +6683,6 @@
       <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-23</description>
       <guid isPermaLink="false">edd25cfa60bcf06847d99c5cdf676b3b</guid>
       <pubDate>2026-06-23</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] 2026 경기 기초학력 보장 학부모 연수 참여 안내새로운 글</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1529820</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-22</description>
-      <guid isPermaLink="false">927a48ebd3149dc15f1d4562743f693b</guid>
-      <pubDate>2026-06-22</pubDate>
-    </item>
-    <item>
-      <title>[관곡초등학교/가정통신문(교육청)] 2026 경기 기초학력 보장 학부모 연수 참여 안내</title>
-      <link>https://gwan-gok-e.goeyi.kr/gwan-gok-e/na/ntt/selectNttInfo.do?mi=&amp;bbsId=13879&amp;nttSn=1529820</link>
-      <description>사이트: 관곡초등학교 | 게시판: 가정통신문(교육청) | 등록일: 2026-06-22</description>
-      <guid isPermaLink="false">ae4d26c711371f640af7198164890f78</guid>
-      <pubDate>2026-06-22</pubDate>
     </item>
   </channel>
 </rss>
